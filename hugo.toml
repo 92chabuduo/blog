@@ -1,0 +1,5 @@
+baseURL = 'https://example.org/'      
+locale = 'zh-CN'                       
+title = 'xx技术博客'
+theme = 'PaperMod'
+defaultContentLanguage = 'zh'          
