@@ -1,5 +1,5 @@
-baseURL = 'https://example.org/'      
+baseURL = 'https://chabuduo-blog-dpyybxubikah.edgeone.run/'      
 locale = 'zh-CN'                       
-title = 'xx技术博客'
+title = '草履虫的技术博客'
 theme = 'PaperMod'
 defaultContentLanguage = 'zh'          
