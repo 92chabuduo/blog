@@ -1,10 +1,10 @@
-```yaml
+---
 title: 给 StarRocks Python Client 提第一个 PR
 date: 2026-12-11
 draft: false
 description: 以两个真实 PR 为例，讲清给开源项目提 PR 的流程、查重定靶、CI 排查和 Design First 加失败测试的代码改动方法。
 version: v1.0
-```
+---
 
 环境跑通后，下一步是提一个 PR。本文讲两个：改一行文档的 PR，和从失败测试写到实现的代码 PR。两个 PR 走同一套流程，差别在改动量。
 

@@ -1,10 +1,10 @@
-```yaml
+---
 title: StarRocks Python Client 开发环境搭建与测试跑通
 date: 2026-12-10
 draft: false
 description: 记录 Windows 上 StarRocks Python Client 的完整开发环境搭建过程及常见坑。
 version: v1.0
-```
+---
 
 想给 StarRocks Python Client 提 PR，第一步是让测试能跑起来，而不是写代码。本文讲三件事：怎么起StarRocks集群（docker），装包，以及单元测试跑通。
 
