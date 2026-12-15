@@ -3,3 +3,7 @@ locale = 'zh-CN'
 title = '草履虫的技术博客'
 theme = 'PaperMod'
 defaultContentLanguage = 'zh'          
+[params.homeInfoParams]
+    Title = "草履虫的技术博客"
+    Content = "大数据平台方向｜Presto / StarRocks / AI｜记录踩坑、源码阅读与开源贡献。欢迎交流。"
+
